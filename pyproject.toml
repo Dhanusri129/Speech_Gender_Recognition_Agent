@@ -1,0 +1,14 @@
+[project]
+name = "speech-gender-recognition-agent"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "streamlit",
+    "numpy",
+    "pandas",
+    "librosa==0.11.0",
+    "matplotlib",
+    "scikit-learn==1.6.1",
+    "joblib",
+    "soundfile"
+]
